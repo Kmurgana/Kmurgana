@@ -23,13 +23,13 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
 <path d="M12 22V12a2 2 0 0 1 2-2h10M408 22V12a2 2 0 0 0-2-2h-10M12 208v10a2 2 0 0 0 2 2h10M408 208v10a2 2 0 0 1-2 2h-10" fill="none" stroke="#00E5FF" stroke-width="1.4" opacity=".75"/>
 <text x="24" y="31" class="t">STACK.USAGE</text>
 <circle cx="396" cy="27.5" r="3" fill="#7CFFB2"><animate attributeName="opacity" values="1;.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
-<text x="386" y="31" class="m" text-anchor="end">SYNC 2026-12-10</text>
+<text x="386" y="31" class="m" text-anchor="end">SYNC 2026-12-11</text>
 <clipPath id="bar"><rect x="24" y="54" width="372" height="10" rx="5"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="54" width="182.89" height="10" fill="#3572A5"/>
-<rect x="206.29" y="54" width="100.28" height="10" fill="#3178c6"/>
+<rect x="24.00" y="54" width="182.90" height="10" fill="#3572A5"/>
+<rect x="206.30" y="54" width="100.27" height="10" fill="#3178c6"/>
 <rect x="305.97" y="54" width="60.01" height="10" fill="#e34c26"/>
-<rect x="365.38" y="54" width="22.86" height="10" fill="#f1e05a"/>
+<rect x="365.39" y="54" width="22.86" height="10" fill="#f1e05a"/>
 <rect x="387.65" y="54" width="4.16" height="10" fill="#336790"/>
 <rect x="391.20" y="54" width="3.71" height="10" fill="#663399"/>
 <rect x="394.31" y="54" width="2.29" height="10" fill="#6B7F95"/>
