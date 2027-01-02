@@ -23,19 +23,19 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
 <path d="M12 22V12a2 2 0 0 1 2-2h10M408 22V12a2 2 0 0 0-2-2h-10M12 208v10a2 2 0 0 0 2 2h10M408 208v10a2 2 0 0 1-2 2h-10" fill="none" stroke="#00E5FF" stroke-width="1.4" opacity=".75"/>
 <text x="24" y="31" class="t">STACK.USAGE</text>
 <circle cx="396" cy="27.5" r="3" fill="#7CFFB2"><animate attributeName="opacity" values="1;.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
-<text x="386" y="31" class="m" text-anchor="end">SYNC 2027-01-01</text>
+<text x="386" y="31" class="m" text-anchor="end">SYNC 2027-01-02</text>
 <clipPath id="bar"><rect x="24" y="54" width="372" height="10" rx="5"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="54" width="197.13" height="10" fill="#3572A5"/>
-<rect x="220.53" y="54" width="96.92" height="10" fill="#3178c6"/>
-<rect x="316.85" y="54" width="50.09" height="10" fill="#e34c26"/>
-<rect x="366.34" y="54" width="22.15" height="10" fill="#f1e05a"/>
-<rect x="387.89" y="54" width="3.65" height="10" fill="#336790"/>
-<rect x="390.94" y="54" width="3.55" height="10" fill="#663399"/>
-<rect x="393.89" y="54" width="2.71" height="10" fill="#6B7F95"/>
+<rect x="24.00" y="54" width="197.49" height="10" fill="#3572A5"/>
+<rect x="220.89" y="54" width="96.69" height="10" fill="#3178c6"/>
+<rect x="316.98" y="54" width="49.97" height="10" fill="#e34c26"/>
+<rect x="366.35" y="54" width="22.10" height="10" fill="#f1e05a"/>
+<rect x="387.86" y="54" width="3.64" height="10" fill="#336790"/>
+<rect x="390.90" y="54" width="3.54" height="10" fill="#663399"/>
+<rect x="393.84" y="54" width="2.76" height="10" fill="#6B7F95"/>
 </g>
-<circle cx="29" cy="90" r="4.5" fill="#3572A5" filter="url(#glow)"/><text x="42" y="94" class="n">Python</text><text x="196" y="94" class="p" text-anchor="end">52.8%</text>
-<circle cx="219" cy="90" r="4.5" fill="#3178c6" filter="url(#glow)"/><text x="232" y="94" class="n">TypeScript</text><text x="386" y="94" class="p" text-anchor="end">25.9%</text>
+<circle cx="29" cy="90" r="4.5" fill="#3572A5" filter="url(#glow)"/><text x="42" y="94" class="n">Python</text><text x="196" y="94" class="p" text-anchor="end">52.9%</text>
+<circle cx="219" cy="90" r="4.5" fill="#3178c6" filter="url(#glow)"/><text x="232" y="94" class="n">TypeScript</text><text x="386" y="94" class="p" text-anchor="end">25.8%</text>
 <circle cx="29" cy="120" r="4.5" fill="#e34c26" filter="url(#glow)"/><text x="42" y="124" class="n">HTML</text><text x="196" y="124" class="p" text-anchor="end">13.3%</text>
 <circle cx="219" cy="120" r="4.5" fill="#f1e05a" filter="url(#glow)"/><text x="232" y="124" class="n">JavaScript</text><text x="386" y="124" class="p" text-anchor="end">5.8%</text>
 <circle cx="29" cy="150" r="4.5" fill="#336790" filter="url(#glow)"/><text x="42" y="154" class="n">PLpgSQL</text><text x="196" y="154" class="p" text-anchor="end">0.8%</text>
